@@ -1,0 +1,169 @@
+{
+  "Australia": {
+    "total_orders": 2563,
+    "orders_2023": 1255,
+    "status_counts": {
+      "Cancelled": 368,
+      "Complete": 646,
+      "Processing": 540,
+      "Returned": 263,
+      "Shipped": 746
+    }
+  },
+  "Austria": {
+    "total_orders": 2,
+    "orders_2023": 1,
+    "status_counts": {
+      "Complete": 1,
+      "Shipped": 1
+    }
+  },
+  "Belgium": {
+    "total_orders": 1400,
+    "orders_2023": 685,
+    "status_counts": {
+      "Cancelled": 183,
+      "Complete": 342,
+      "Processing": 277,
+      "Returned": 143,
+      "Shipped": 455
+    }
+  },
+  "Brasil": {
+    "total_orders": 17775,
+    "orders_2023": 8618,
+    "status_counts": {
+      "Cancelled": 2704,
+      "Complete": 4484,
+      "Processing": 3590,
+      "Returned": 1779,
+      "Shipped": 5218
+    }
+  },
+  "China": {
+    "total_orders": 41943,
+    "orders_2023": 20365,
+    "status_counts": {
+      "Cancelled": 6393,
+      "Complete": 10455,
+      "Processing": 8324,
+      "Returned": 4198,
+      "Shipped": 12573
+    }
+  },
+  "Colombia": {
+    "total_orders": 19,
+    "orders_2023": 16,
+    "status_counts": {
+      "Cancelled": 3,
+      "Complete": 6,
+      "Processing": 4,
+      "Returned": 2,
+      "Shipped": 4
+    }
+  },
+  "Deutschland": {
+    "total_orders": 1,
+    "orders_2023": 1,
+    "status_counts": {
+      "Complete": 1
+    }
+  },
+  "España": {
+    "total_orders": 4,
+    "orders_2023": 1,
+    "status_counts": {
+      "Complete": 1,
+      "Processing": 2,
+      "Returned": 1
+    }
+  },
+  "France": {
+    "total_orders": 5825,
+    "orders_2023": 2775,
+    "status_counts": {
+      "Cancelled": 867,
+      "Complete": 1432,
+      "Processing": 1126,
+      "Returned": 601,
+      "Shipped": 1799
+    }
+  },
+  "Germany": {
+    "total_orders": 5164,
+    "orders_2023": 2475,
+    "status_counts": {
+      "Cancelled": 755,
+      "Complete": 1291,
+      "Processing": 1079,
+      "Returned": 483,
+      "Shipped": 1556
+    }
+  },
+  "Japan": {
+    "total_orders": 2866,
+    "orders_2023": 1393,
+    "status_counts": {
+      "Cancelled": 399,
+      "Complete": 740,
+      "Processing": 558,
+      "Returned": 307,
+      "Shipped": 862
+    }
+  },
+  "Poland": {
+    "total_orders": 320,
+    "orders_2023": 142,
+    "status_counts": {
+      "Cancelled": 44,
+      "Complete": 76,
+      "Processing": 76,
+      "Returned": 35,
+      "Shipped": 89
+    }
+  },
+  "South Korea": {
+    "total_orders": 6475,
+    "orders_2023": 3074,
+    "status_counts": {
+      "Cancelled": 913,
+      "Complete": 1613,
+      "Processing": 1279,
+      "Returned": 684,
+      "Shipped": 1986
+    }
+  },
+  "Spain": {
+    "total_orders": 4868,
+    "orders_2023": 2403,
+    "status_counts": {
+      "Cancelled": 723,
+      "Complete": 1198,
+      "Processing": 1027,
+      "Returned": 485,
+      "Shipped": 1435
+    }
+  },
+  "United Kingdom": {
+    "total_orders": 5534,
+    "orders_2023": 2596,
+    "status_counts": {
+      "Cancelled": 802,
+      "Complete": 1379,
+      "Processing": 1123,
+      "Returned": 563,
+      "Shipped": 1667
+    }
+  },
+  "United States": {
+    "total_orders": 27404,
+    "orders_2023": 13241,
+    "status_counts": {
+      "Cancelled": 4015,
+      "Complete": 6924,
+      "Processing": 5535,
+      "Returned": 2681,
+      "Shipped": 8249
+    }
+  }
+}
