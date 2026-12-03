@@ -35,12 +35,21 @@ def get_order_counts(country: str) -> dict:
 
 
 @mcp.tool
-def get_order_status_counts(country: str) -> dict:
-    """Get all-time distinct order counts by item status for a country from list_countries."""
+def get_order_status_counts(country: str, status: str | None = None) -> dict:
+    """Get distinct order counts by item status. Omit status to return all statuses."""
     name = find_country(country)
     if name is None:
         return {"ok": False, "error": "country_not_found", "country": country}
-    return {"ok": True, "country": name, "status_counts": DATA[name]["status_counts"]}
+
+    counts = DATA[name]["status_counts"]
+    if status is not None:
+        normalized = status.strip().casefold()
+        match = next((key for key in counts if key.casefold() == normalized), None)
+        if match is None:
+            return {"ok": False, "error": "status_not_found", "status": status}
+        counts = {match: counts[match]}
+
+    return {"ok": True, "country": name, "status_counts": counts}
 
 
 if __name__ == "__main__":
